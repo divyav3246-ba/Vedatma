@@ -4,86 +4,323 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vedatma | Ancient Wisdom. Eternal Soul.</title>
-    <link rel="stylesheet" href="style.css">
+
+    <title>Vedatma | Spiritual Wisdom for Everyone</title>
+    <meta name="description" content="Explore India's spiritual wisdom through scriptures, shlokas, learning and devotional music.">
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
 </head>
+
 <body>
 
-    <header>
-        <div class="logo">
-            <span>ॐ</span>
-            <div>
-                <h2>VEDATMA</h2>
-                <small>वेदात्मा</small>
-            </div>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container nav-container">
+
+            <a href="#home" class="brand">
+                <span class="brand-symbol">ॐ</span>
+                <span>
+                    <strong>VEDATMA</strong>
+                    <small>वेदात्मा</small>
+                </span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#home" data-i18n="navHome">Home</a>
+                <a href="#scriptures" data-i18n="navScriptures">Scriptures</a>
+                <a href="#shlokas" data-i18n="navShlokas">Shlokas</a>
+                <a href="#listen" data-i18n="navListen">Listen</a>
+                <a href="#about" data-i18n="navAbout">About</a>
+            </nav>
+
+            <select id="languageSelect" aria-label="Select language">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="sa">संस्कृतम्</option>
+            </select>
+
         </div>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#explore">Explore</a>
-            <a href="#shlokas">Shlokas</a>
-            <a href="#listen">Listen</a>
-        </nav>
-
-        <select id="language">
-            <option value="en">English</option>
-            <option value="te">తెలుగు</option>
-            <option value="hi">हिन्दी</option>
-            <option value="sa">संस्कृतम्</option>
-        </select>
     </header>
 
     <main>
+
+        <!-- HERO -->
         <section class="hero" id="home">
-            <p class="eyebrow">A JOURNEY THROUGH INDIA'S SACRED WISDOM</p>
-            <h1>Discover the Wisdom<br>Within You.</h1>
-            <p class="subtitle">
-                Explore ancient scriptures, understand timeless
-                teachings and bring spiritual wisdom into everyday life.
-            </p>
-            <a href="#explore" class="primary-button">Begin Your Journey</a>
-        </section>
+            <div class="hero-overlay"></div>
 
-        <section class="features" id="explore">
-            <h2>Explore Vedatma</h2>
-            <p>Discover different paths to spiritual understanding.</p>
+            <div class="container hero-content">
 
-            <div class="feature-grid">
-                <article class="feature-card">
-                    <span>📖</span>
-                    <h3>Read</h3>
-                    <p>Explore sacred scriptures and ancient texts.</p>
-                </article>
+                <p class="eyebrow" data-i18n="heroEyebrow">
+                    THE LIGHT OF ANCIENT WISDOM
+                </p>
 
-                <article class="feature-card" id="listen">
-                    <span>🎵</span>
-                    <h3>Listen</h3>
-                    <p>Experience bhajans, mantras and devotional music.</p>
-                </article>
+                <h1 data-i18n="heroTitle">
+                    Discover the Wisdom<br>
+                    Within You
+                </h1>
 
-                <article class="feature-card" id="shlokas">
-                    <span>🪷</span>
-                    <h3>Understand</h3>
-                    <p>Discover the meanings behind timeless wisdom.</p>
-                </article>
+                <div class="gold-divider"></div>
+
+                <p class="hero-description" data-i18n="heroDescription">
+                    Explore India's timeless spiritual knowledge,
+                    understand ancient scriptures and bring their
+                    wisdom into everyday life.
+                </p>
+
+                <a href="#scriptures" class="primary-button"
+                   data-i18n="heroButton">
+                    Begin Your Journey
+                </a>
+
+                <div class="hero-om">ॐ</div>
+
             </div>
         </section>
 
-        <section class="daily">
-            <p class="eyebrow">DAILY SPIRITUAL WISDOM</p>
-            <h2>Bhagavad Gita</h2>
-            <h3>कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।</h3>
-            <p>Focus on your actions, not merely on their results.</p>
-            <small>Chapter 2 · Shloka 47 · Excerpt</small>
+        <!-- INTRODUCTION -->
+        <section class="intro section-padding" id="about">
+            <div class="container narrow-container">
+
+                <p class="section-label" data-i18n="introLabel">
+                    WELCOME TO VEDATMA
+                </p>
+
+                <h2 data-i18n="introTitle">
+                    Ancient Wisdom. Timeless Living.
+                </h2>
+
+                <p data-i18n="introDescription">
+                    Vedatma is a spiritual learning platform created
+                    to make India's ancient knowledge accessible to
+                    everyone. Discover the meaning behind scriptures,
+                    learn sacred teachings and explore the connection
+                    between wisdom and everyday life.
+                </p>
+
+            </div>
         </section>
+
+        <!-- LEARNING CATEGORIES -->
+        <section class="learning section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="exploreLabel">
+                        EXPLORE VEDATMA
+                    </p>
+
+                    <h2 data-i18n="exploreTitle">
+                        A Journey Through Wisdom
+                    </h2>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card">
+                        <div class="feature-icon">📜</div>
+                        <h3 data-i18n="cardReadTitle">Read</h3>
+                        <p data-i18n="cardReadText">
+                            Explore ancient scriptures and sacred texts.
+                        </p>
+                        <a href="#scriptures" data-i18n="discover">
+                            Discover More →
+                        </a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🪷</div>
+                        <h3 data-i18n="cardUnderstandTitle">Understand</h3>
+                        <p data-i18n="cardUnderstandText">
+                            Learn shlokas, meanings and spiritual lessons.
+                        </p>
+                        <a href="#shlokas" data-i18n="discover">
+                            Discover More →
+                        </a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🎵</div>
+                        <h3 data-i18n="cardListenTitle">Listen</h3>
+                        <p data-i18n="cardListenText">
+                            Explore devotional music and sacred chants.
+                        </p>
+                        <a href="#listen" data-i18n="discover">
+                            Discover More →
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SCRIPTURES -->
+        <section class="scriptures section-padding" id="scriptures">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="scriptureLabel">
+                        SACRED KNOWLEDGE
+                    </p>
+
+                    <h2 data-i18n="scriptureTitle">
+                        Explore the Scriptures
+                    </h2>
+
+                    <p data-i18n="scriptureDescription">
+                        Begin exploring some of India's most treasured
+                        spiritual works.
+                    </p>
+                </div>
+
+                <div class="scripture-grid">
+
+                    <article class="scripture-card">
+                        <div class="scripture-number">01</div>
+                        <h3 data-i18n="gitaTitle">Bhagavad Gita</h3>
+                        <p data-i18n="gitaText">
+                            Wisdom on duty, action, devotion and life.
+                        </p>
+                        <a href="#shlokas" data-i18n="explore">
+                            Explore →
+                        </a>
+                    </article>
+
+                    <article class="scripture-card">
+                        <div class="scripture-number">02</div>
+                        <h3 data-i18n="ramayanaTitle">Ramayana</h3>
+                        <p data-i18n="ramayanaText">
+                            Discover the ideals of courage, devotion
+                            and righteousness.
+                        </p>
+                        <a href="#shlokas" data-i18n="explore">
+                            Explore →
+                        </a>
+                    </article>
+
+                    <article class="scripture-card">
+                        <div class="scripture-number">03</div>
+                        <h3 data-i18n="mahabharataTitle">Mahabharata</h3>
+                        <p data-i18n="mahabharataText">
+                            Explore choices, relationships, values
+                            and human nature.
+                        </p>
+                        <a href="#shlokas" data-i18n="explore">
+                            Explore →
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- DAILY SHLOKA -->
+        <section class="daily-shloka section-padding" id="shlokas">
+            <div class="container shloka-container">
+
+                <p class="section-label" data-i18n="dailyLabel">
+                    THOUGHT FOR THE DAY
+                </p>
+
+                <h2 data-i18n="dailyTitle">A Shloka to Reflect Upon</h2>
+
+                <div class="shloka-box">
+
+                    <p class="sanskrit-text">
+                        कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।
+                        <br>
+                        मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥
+                    </p>
+
+                    <p class="shloka-reference">
+                        Bhagavad Gita · Chapter 2 · Verse 47
+                    </p>
+
+                    <div class="gold-divider"></div>
+
+                    <p data-i18n="shlokaMeaning">
+                        You have the right to perform your actions,
+                        but not to claim the fruits of those actions.
+                        Do not let the results be your sole motivation,
+                        and do not become attached to inaction.
+                    </p>
+
+                    <p class="shloka-note" data-i18n="shlokaNote">
+                        Focus on sincere effort. Let wisdom guide
+                        your actions.
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- AUDIO -->
+        <section class="audio-section section-padding" id="listen">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="audioLabel">
+                        LISTEN AND REFLECT
+                    </p>
+
+                    <h2 data-i18n="audioTitle">
+                        Discover Sacred Sounds
+                    </h2>
+
+                    <p data-i18n="audioDescription">
+                        A space for devotional music, mantras,
+                        chants and spiritual listening.
+                    </p>
+                </div>
+
+                <div class="audio-grid">
+
+                    <div class="audio-card">
+                        <span>🕉️</span>
+                        <h3 data-i18n="audioMantras">Mantras</h3>
+                    </div>
+
+                    <div class="audio-card">
+                        <span>🙏</span>
+                        <h3 data-i18n="audioBhajans">Bhajans</h3>
+                    </div>
+
+                    <div class="audio-card">
+                        <span>🔔</span>
+                        <h3 data-i18n="audioChants">Sacred Chants</h3>
+                    </div>
+
+                </div>
+
+                <p class="audio-note" data-i18n="audioNote">
+                    Audio experiences will be introduced in a future update.
+                </p>
+
+            </div>
+        </section>
+
     </main>
 
-    <footer>
-        <h2>VEDATMA · वेदात्मा</h2>
-        <p>Ancient Wisdom. Eternal Soul.</p>
-        <p>© 2026 Vedatma. All rights reserved.</p>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-brand">
+                <span>ॐ</span>
+                <strong>VEDATMA · वेदात्मा</strong>
+            </div>
+
+            <p data-i18n="footerText">
+                Preserving wisdom. Inspiring meaningful living.
+            </p>
+
+            <p class="copyright">
+                © 2026 Vedatma. All rights reserved.
+            </p>
+
+        </div>
     </footer>
 
-    <script src="script.js"></script>
 </body>
 </html>
